@@ -5,6 +5,9 @@ A great sustainable choice:
 
 When you are buying [moissanite engagement rings](https://www.ilikediamond.com/products/10-carat-moissanite-diamond-ring-triangle-shaped-wedding-ring-made-with-sterling-silver-triangle-cut-gift-for-wedding-engagement-and-anniversary-d-color-vvs1-clarity-sterling-silver-for-women-with-gift-box-hong-kong-size-9-to-20), you are going for responsible choices, this type is available in nature and it does not involve any unethical practice. People who are conscious about the environment and other societal factors are going for this, you should also make responsible choices, he said. 
 
+![image](https://user-images.githubusercontent.com/111842114/194697456-d53ccc3f-7faa-4f6e-8c7c-122d8dde623f.png)
+
+
 <h3><strong>What makes us the best store?&nbsp;</strong><strong></strong></h3>
 
 <ul><li>The first thing is that we have an array of <strong>moissanite engagement ring sets t</strong>hat you can choose from. All our designs are trendy and off beat, you can choose any shape, style, and form to get the most beautiful rings for your engagement&nbsp;</li><li>The tact of the matter is that whether you are looking for engagement rings for men or women, you have it here. We also get you a good collection, from rings to earrings and necklaces, you are going to get it all, the best thing is these are affordable and can be delivered to you at the right time, he added.</li></ul>
